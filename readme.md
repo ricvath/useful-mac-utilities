@@ -10,6 +10,7 @@
 - [Browserosaurus](https://browserosaurus.com/) The browser prompter for Mac.
 - [Tyke](https://tyke.app/) Notes in your menubar.
 - [Station](https://getstation.com) All your web services in one app. (Free for personal use)
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### File management
 - [App Cleaner](https://freemacsoft.net/appcleaner/) Uninstall unwanted apps properly.
